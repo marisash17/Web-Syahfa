@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Data & Tugas</title>
+    <link rel="stylesheet" href="website.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Website Data & Tugas</h1>
+
+        <div class="card">
+            <h2>Formulir Pendaftaran</h2>
+            <div class="input-group">
+                <input type="text" id="nama" placeholder="Masukkan Nama">
+                <input type="text" id="kelas" placeholder="Masukkan Kelas">
+                <input type="text" id="jurusan" placeholder="Masukkan Jurusan">
+                <button id="btnDaftar">
+                    Daftar
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Table Data Siswa</h2>
+            <div class="table-container">
+                <table id="tableSiswa">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>Kelas</th>
+                            <th>Jurusan</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataSiswa">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>To Do List</h2>
+            <div class="input-todo">
+                <input type="text" id="todoInput" placeholder="Masukkan tugas">
+                <button id="btnTambahTodo">
+                    Tambah
+                </button>
+            </div>
+            <ul id="todoList"></ul>
+        </div>
+    </div>
+    <script src="website.js"></script>
+</body>
+</html>
